@@ -124,6 +124,15 @@ thead th.n{color:var(--turq)}
 .modes .inc{background:var(--panel);border-color:rgba(60,240,234,.42)}
 .modes h3{font-family:var(--display);font-size:1.45em;line-height:1.12;color:var(--text);font-weight:600;letter-spacing:-.015em;margin:.45em 0 .35em}
 .pill{font-size:.82em}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:2.2vh clamp(20px,3vw,48px);margin-top:clamp(20px,4vh,40px)}
+.wins > *{display:grid;grid-template-columns:auto 1fr;gap:1.2em;align-items:center;color:var(--soft);text-decoration:none;min-width:0}
+.wins img,.wins em{height:19vh;aspect-ratio:16/9;border-radius:10px;border:1px solid var(--line);object-fit:cover;display:block}
+.wins em{display:grid;place-items:center;text-align:center;background:var(--panel);font-family:var(--display);font-style:normal;font-weight:700;font-size:1.5em;line-height:1.1;color:var(--lime);letter-spacing:-.02em}
+.wins span{font-size:.95em;line-height:1.4}
+.wins b{display:block;font-size:1.12em}
+.wins i{display:block;font-style:normal;color:var(--dim);font-size:.88em;margin-bottom:.4em}
+.wins a:focus-visible{outline:2px solid var(--turq);outline-offset:4px;border-radius:10px}
+.fine{font-size:.74em;color:var(--dim);margin-top:2.2vh;max-width:none}
 .roster{display:grid;grid-template-columns:1fr 1fr;gap:1.1em 2em;margin-top:1.6em}
 .roster b{display:block}
 .roster span{font-size:.93em}
@@ -151,7 +160,8 @@ kbd{font-family:var(--body);font-size:.72em;color:var(--dim)}
   .split,.two{grid-template-columns:1fr}
   .split .art{grid-column:1;grid-row:1;height:34vh}
   .split > .pad{grid-row:2}
-  .cols,.math,.vs,.roster{grid-template-columns:1fr}
+  .cols,.math,.vs,.roster,.wins{grid-template-columns:1fr}
+  .wins img,.wins em{height:auto;width:38vw}
   .cols > div + div{border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:18px}
   .math div{padding-bottom:1.2em}
   #rail span[data-k]{display:none}
@@ -265,6 +275,54 @@ kbd{font-family:var(--body);font-size:.72em;color:var(--dim)}
       <span><b>14 to 21 days</b>lead to close</span>
     </div>
     <p class="note" style="font-size:.86em;color:var(--dim);margin-top:2em">Prefer the phone? 80 connections a day with 30 real conversations of 90 seconds or more gets a similar result.</p>
+  </div>
+</section>
+
+<!-- WINS -->
+<section class="s plain" data-k="model">
+  <div class="pad">
+    <h2>Operators who cut their cost per deal</h2>
+    <div class="wins">
+      <a href="https://www.youtube.com/watch?v=eYyVR_QTx4Q" target="_blank" rel="noopener"><img src="img/wins/joe.jpg" alt="Joe McFarland interview"><span><b>Joe McFarland</b><i>Realtor, South Florida</i>Went from $10K to $15K a month on paid leads to about $575.</span></a>
+      <a href="https://www.youtube.com/watch?v=CVDsrMdz88I" target="_blank" rel="noopener"><img src="img/wins/hieu.jpg" alt="Hieu Bui interview"><span><b>Hieu Bui</b><i>Georgia and South Carolina</i>About 57 deals in a year, every one from an agent.</span></a>
+      <a href="https://www.youtube.com/watch?v=IuBG_qDblGg" target="_blank" rel="noopener"><img src="img/wins/carlos.jpg" alt="Carlos Gonzalez interview"><span><b>Carlos Gonzalez</b><i>Miami</i>One market, solo, about two hours a day.</span></a>
+      <a href="https://www.youtube.com/watch?v=P9xZ4RtM-7Y" target="_blank" rel="noopener"><img src="img/wins/ed.jpg" alt="Ed Zamora interview"><span><b>Ed Zamora</b><i>Broker, Texas</i>Solo, one to two hours a day. One deal for every nine offers.</span></a>
+      <a href="https://www.youtube.com/watch?v=pi0WA9-zjeU" target="_blank" rel="noopener"><img src="img/wins/nick-v.jpg" alt="Nick Valerelli interview"><span><b>Nick Valerelli</b><i>Jacksonville</i>Eight deals in 90 days on 90 minutes a day.</span></a>
+      <a href="https://www.youtube.com/watch?v=CiBgHKJZmNs" target="_blank" rel="noopener"><img src="img/wins/esteban.jpg" alt="Esteban Ruelas interview"><span><b>Esteban Ruelas</b><i>Texas</i>From one deal every six months to two or three a month.</span></a>
+    </div>
+    <p class="fine">From member interviews on Matt's YouTube channel. Results vary.</p>
+  </div>
+</section>
+
+<!-- WINS -->
+<section class="s plain" data-k="model">
+  <div class="pad">
+    <h2>Agents, flippers and small teams</h2>
+    <div class="wins">
+      <a href="https://www.youtube.com/watch?v=57VUi_PNRI0" target="_blank" rel="noopener"><img src="img/wins/larry-garrison.jpg" alt="Larry Smith and Garrison Cohen interview"><span><b>Larry Smith and Garrison Cohen</b><i>Longtime agent, Dallas</i>A $40K fee on a deal that had gone dead.</span></a>
+      <a href="https://www.youtube.com/watch?v=eUuLdQrSo4w" target="_blank" rel="noopener"><img src="img/wins/adrian.jpg" alt="Adrian interview"><span><b>Adrian</b><i>Flipper and builder, Dallas Fort Worth</i>Agents send him deals every morning.</span></a>
+      <a href="https://www.youtube.com/watch?v=wWYSmvkWHW0" target="_blank" rel="noopener"><img src="img/wins/adam.jpg" alt="Adam DeRosa interview"><span><b>Adam DeRosa</b><i>Tulsa, age 20</i>Prices every deal from the buyer backwards.</span></a>
+      <a href="https://www.youtube.com/watch?v=d_8GU0RLKXQ" target="_blank" rel="noopener"><img src="img/wins/nick-dwyer.jpg" alt="Nick and Dwyer interview"><span><b>Nick and Dwyer</b><i>Georgia and Florida</i>Had paid for every mentorship out there. $350K by August.</span></a>
+      <a href="https://www.youtube.com/watch?v=8KcMh7XLGwQ" target="_blank" rel="noopener"><img src="img/wins/mac-chris.jpg" alt="Mac Burke and Chris Bamford interview"><span><b>Mac Burke and Chris Bamford</b><i>East Texas</i>Three agent deals in about six weeks.</span></a>
+      <div><em>7 contracts<br>in 60 days</em><span><b>Jeff Chacon</b><i>Atlanta, in the business since 2015</i>Three deals in ten months, then seven contracts in two.</span></div>
+    </div>
+    <p class="fine">From member interviews on Matt's YouTube channel. Results vary.</p>
+  </div>
+</section>
+
+<!-- WINS -->
+<section class="s plain" data-k="model">
+  <div class="pad">
+    <h2>Built around a full-time job</h2>
+    <div class="wins">
+      <a href="https://www.youtube.com/watch?v=qg2wZs7h-gI" target="_blank" rel="noopener"><img src="img/wins/dan.jpg" alt="Dan Moe interview"><span><b>Dan Moe</b><i>Firefighter, Phoenix</i>First deal in under three weeks. AI works his shifts.</span></a>
+      <a href="https://www.youtube.com/watch?v=APLnhTNld7s" target="_blank" rel="noopener"><img src="img/wins/thiago.jpg" alt="Thiago Rodriguez interview"><span><b>Thiago Rodriguez</b><i>Full-time job</i>About a contract a week on under 20 hours.</span></a>
+      <a href="https://www.youtube.com/watch?v=6Qb3GEKjG-E" target="_blank" rel="noopener"><img src="img/wins/kory.jpg" alt="Kory Kempton interview"><span><b>Kory Kempton</b><i>Left a 20-year job</i>Six deals closed by July.</span></a>
+      <a href="https://www.youtube.com/watch?v=uE2ib2w5Ihg" target="_blank" rel="noopener"><img src="img/wins/rick.jpg" alt="Rick Banda interview"><span><b>Rick Banda</b><i>23 years in another industry</i>Four contracts in a month after years of none.</span></a>
+      <a href="https://www.youtube.com/watch?v=K1DvzYZqnnY" target="_blank" rel="noopener"><img src="img/wins/seth.jpg" alt="Seth Chapuis interview"><span><b>Seth Chapuis</b><i>Teacher, Oklahoma</i>Five contracts in two months.</span></a>
+      <a href="https://www.youtube.com/watch?v=dLMJjSw5Gqs" target="_blank" rel="noopener"><img src="img/wins/kadia-melody-wanya.jpg" alt="Kadia, Melody and Wanya interview"><span><b>Kadia, Melody and Wanya</b><i>Working full-time</i>First deals inside 30 days.</span></a>
+    </div>
+    <p class="fine">From member interviews on Matt's YouTube channel. Results vary.</p>
   </div>
 </section>
 
