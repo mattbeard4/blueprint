@@ -119,6 +119,11 @@ thead th.n{color:var(--turq)}
 .steps li::before{content:counter(st);font-family:var(--display);font-weight:700;color:var(--turq)}
 .steps b{display:block}
 .steps span{font-size:.93em}
+.modes{display:grid;gap:14px;margin-top:1.8em}
+.modes > div{border:1px solid var(--line);border-radius:16px;padding:1.2em 1.4em 1.3em}
+.modes .inc{background:var(--panel);border-color:rgba(60,240,234,.42)}
+.modes h3{font-family:var(--display);font-size:1.45em;line-height:1.12;color:var(--text);font-weight:600;letter-spacing:-.015em;margin:.45em 0 .35em}
+.pill{font-size:.82em}
 .roster{display:grid;grid-template-columns:1fr 1fr;gap:1.1em 2em;margin-top:1.6em}
 .roster b{display:block}
 .roster span{font-size:.93em}
@@ -270,7 +275,7 @@ kbd{font-family:var(--body);font-size:.72em;color:var(--dim)}
     <p class="lead">The model tells you what to do. The tool does it every day, whether you feel like it or not.</p>
     <ol class="steps" style="margin-top:1.8em">
       <li><div><b>20,000+ agents loaded for your market</b><span>New lists every month.</span></div></li>
-      <li><div><b>AI texts them and answers replies</b><span>With four months of follow-up behind every first text.</span></div></li>
+      <li><div><b>AI bots text them and answer replies</b><span>With four months of follow-up behind every first text.</span></div></li>
       <li><div><b>Every agent is qualified and sorted</b><span>Into Tier 1, 2 or 3, automatically.</span></div></li>
       <li><div><b>You get a short call list each day</b><span>One to two focused hours. Offers, then buyers.</span></div></li>
     </ol>
@@ -290,18 +295,22 @@ kbd{font-family:var(--body);font-size:.72em;color:var(--dim)}
   </div>
 </section>
 
-<!-- 10 AI TEAM -->
+<!-- 10 BOTS INCLUDED, OS OPTIONAL -->
 <section class="s split" data-k="tool">
   <div class="pad">
-    <h2>People used to mean VAs. Now it means AI.</h2>
-    <p class="lead">No Fluff OS is a team of AI agents that runs your Deal Generator for you.</p>
-    <div class="roster">
-      <div><b>Outreach agent</b><span>Texts agents and answers every reply.</span></div>
-      <div><b>Voice agent</b><span>Calls the agent the moment they send a property.</span></div>
-      <div><b>Dispo agent</b><span>Texts, calls and qualifies your cash buyers.</span></div>
-      <div><b>Systems manager</b><span>Reports, settings and answers, by chat.</span></div>
+    <h2>The AI bots are included</h2>
+    <div class="modes">
+      <div class="inc">
+        <span class="pill t">Included with the Deal Generator</span>
+        <h3>AI bots do the outreach</h3>
+        <p>They text agents, answer replies, follow up for months and sort every agent into a tier. You make the calls and the offers.</p>
+      </div>
+      <div>
+        <span class="pill l">Optional: No Fluff OS</span>
+        <h3>Want it fully autonomous?</h3>
+        <p>AI agents also call the agents, work your cash buyers and report to you by chat. You make the decisions.</p>
+      </div>
     </div>
-    <span class="addon">Optional add-on</span>
   </div>
   <div class="art"><img src="img/ai-team.jpg" alt=""></div>
 </section>
